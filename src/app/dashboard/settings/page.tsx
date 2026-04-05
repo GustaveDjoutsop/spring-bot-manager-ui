@@ -8,7 +8,7 @@ import { cn } from '@/lib/utils';
 
 export default function SettingsPage() {
   const apiUrl =
-    process.env.NEXT_PUBLIC_API_URL || 'http://localhost:8080';
+    process.env.NEXT_PUBLIC_API_URL || 'http://localhost:8090';
 
   const [refreshResult, setRefreshResult] = useState<{
     botsLoaded: number;
